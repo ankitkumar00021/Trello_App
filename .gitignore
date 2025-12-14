@@ -1,0 +1,7 @@
+# dependencies
+node_modules/
+dist/
+build/
+.vite/
+.cache/
+.env

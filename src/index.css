@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-800;
+  }
+}
+
+@layer components {
+  .board-column {
+      @apply bg-white rounded-2xl p-5 min-h-[500px] shadow-sm border border-gray-100;
+  }
+
+.task-card {
+  @apply bg-white rounded-xl p-4 mb-4 transition-all duration-200 hover:shadow-md border border-gray-200 relative;
+}
+
+.drag-handle {
+  @apply select-none;
+}
+
+.task-card:hover .drag-handle {
+  @apply text-gray-600;
+}
+
+.delete-btn {
+  @apply cursor-pointer;
+}
+
+.task-content {
+  @apply cursor-pointer hover:text-blue-600 transition-colors;
+}
+  
+  .drag-over {
+    @apply bg-gray-50 border-2 border-dashed border-gray-300 rounded-2xl;
+  }
+}
